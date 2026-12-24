@@ -1,0 +1,6 @@
+{
+  "Name": "AssignmentDeadlineTracker",
+  "ProjectType": "Process",
+  "Description": "Smart deadline alerts for assignments due today or in the next three days.",
+  "MainFile": "Main.xaml"
+}
